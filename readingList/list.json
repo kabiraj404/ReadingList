@@ -1,5 +1,15 @@
 [
   {
+    "title": "Lucky · Joe Reeve",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "description": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.",
+    "site": "Joe Reeve",
+    "author": "Joe Reeve",
+    "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
+    "tag": "**** {programming} this is nice way of summarizing the current scenarios ",
+    "date": "2026-12-21"
+  },
+  {
     "title": "It’s already too late | the singularity is nearer",
     "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
     "description": "It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction”",
