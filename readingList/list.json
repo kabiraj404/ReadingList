@@ -1,5 +1,15 @@
 [
   {
+    "title": "The Most Important Days of the Last 175 Years, According to Readers - The New York Times",
+    "url": "https://www.nytimes.com/interactive/2026/12/23/magazine/175-important-days-reader-picks.html",
+    "description": "More than 3,300 readers, including Hillary Clinton, wrote in to nominate days that should’ve made our list.",
+    "site": "www.nytimes.com",
+    "author": "",
+    "image": "https://static01.nyt.com/images/2026/12/21/magazine/35mag-175readerpromostill/35mag-175readerpromostill-facebookJumbo-v2.jpg",
+    "tag": "** {history}  some of the topics seems so distant ",
+    "date": "2026-12-24"
+  },
+  {
     "title": "Boris Cherny's Blog",
     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
     "description": "In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages. These increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code.",
